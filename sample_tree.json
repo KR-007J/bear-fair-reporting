@@ -1,0 +1,15 @@
+{
+  "root": "pkg:pypi/well-scored-app@1.4.0",
+  "packages": {
+    "pkg:pypi/well-scored-app@1.4.0": { "scorecard": 8.4, "osv_ids": [], "checks": { "Maintained": 10, "Pinned-Dependencies": 8 } },
+    "pkg:pypi/api-client@2.1.0": { "scorecard": 7.8, "osv_ids": [], "checks": { "Maintained": 8, "Pinned-Dependencies": 6 } },
+    "pkg:pypi/telemetry-sdk@0.9.0": { "scorecard": 5.5, "osv_ids": [], "checks": { "Maintained": 0, "Pinned-Dependencies": 4 } },
+    "pkg:pypi/legacy-xml@0.3.2": { "scorecard": 2.6, "osv_ids": ["OSV-2026-0042"], "checks": { "Maintained": 0, "Pinned-Dependencies": 0 } },
+    "pkg:pypi/internal-helper@0.1.0": { "scorecard": null, "osv_ids": [], "sbom_incomplete": true }
+  },
+  "edges": {
+    "pkg:pypi/well-scored-app@1.4.0": ["pkg:pypi/api-client@2.1.0", "pkg:pypi/telemetry-sdk@0.9.0"],
+    "pkg:pypi/api-client@2.1.0": ["pkg:pypi/legacy-xml@0.3.2", "pkg:pypi/internal-helper@0.1.0"],
+    "pkg:pypi/telemetry-sdk@0.9.0": ["pkg:pypi/legacy-xml@0.3.2"]
+  }
+}
