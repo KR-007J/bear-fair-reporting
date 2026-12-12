@@ -30,3 +30,9 @@ Re-collect live data:
 ```bash
 python3 fair_reporting.py collect --output data/snapshot_2026_12_11.json
 ```
+
+Export GUAC v1.1.0-compatible CycloneDX 1.6 SBOMs (with normalized HTTPS VCS URLs) across all 24 roots:
+
+```bash
+python3 guac_bridge.py export data/snapshot_2026_12_11.json /tmp/guac_cdx16
+```
