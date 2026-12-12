@@ -178,6 +178,24 @@ def test_fair_reporting_decomposes_solo_maintainer_and_anonymizes() -> None:
     assert row["support_leverage"] == 6  # 2 roots * 3 one-PR gaps
 
 
+def test_cargo_lock_to_cyclonedx_roundtrip() -> None:
+    lock_text = (
+        'version = 3\n\n'
+        '[[package]]\nname = "demo"\nversion = "1.0.0"\ndependencies = ["mid"]\n\n'
+        '[[package]]\nname = "mid"\nversion = "0.2.0"\ndependencies = ["leaf 0.1.0"]\n\n'
+        '[[package]]\nname = "leaf"\nversion = "0.1.0"\n'
+    )
+    sbom = fr.cargo_lock_to_cyclonedx_sbom(lock_text, "demo", "1.0.0")
+    assert sbom["specVersion"] == "1.6"
+    assert sbom["metadata"]["component"]["purl"] == "pkg:cargo/demo@1.0.0"
+    ingested = fr.ingest_cyclonedx_sbom(sbom)
+    assert [(n["bom_ref"], n["depth"]) for n in ingested["nodes"]] == [
+        ("pkg:cargo/demo@1.0.0", 0),
+        ("pkg:cargo/mid@0.2.0", 1),
+        ("pkg:cargo/leaf@0.1.0", 2),
+    ]
+
+
 def test_offline_snapshot_replay_is_deterministic() -> None:
     snap_path = Path(__file__).resolve().parent / "data" / "snapshot_2026_12_11.json"
     if not snap_path.exists():
@@ -187,4 +205,5 @@ def test_offline_snapshot_replay_is_deterministic() -> None:
     s2 = fr.analyze_fair_reporting(snap)
     assert s1 == s2
     assert s1["roots_total"] == 24
+    assert s1["graph_sources"].get("unavailable", 0) == 0
     assert s1["case_recovered_repos"] >= 2

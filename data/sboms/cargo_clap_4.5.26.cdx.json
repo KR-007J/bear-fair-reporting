@@ -1,0 +1,201 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "bom-ref": "pkg:cargo/clap@4.5.26",
+      "type": "library",
+      "name": "clap",
+      "version": "4.5.26",
+      "purl": "pkg:cargo/clap@4.5.26"
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "pkg:cargo/clap_builder@4.5.26",
+      "type": "library",
+      "name": "clap_builder",
+      "version": "4.5.26",
+      "purl": "pkg:cargo/clap_builder@4.5.26"
+    },
+    {
+      "bom-ref": "pkg:cargo/anstream@0.6.21",
+      "type": "library",
+      "name": "anstream",
+      "version": "0.6.21",
+      "purl": "pkg:cargo/anstream@0.6.21"
+    },
+    {
+      "bom-ref": "pkg:cargo/anstyle@1.0.15",
+      "type": "library",
+      "name": "anstyle",
+      "version": "1.0.15",
+      "purl": "pkg:cargo/anstyle@1.0.15"
+    },
+    {
+      "bom-ref": "pkg:cargo/clap_lex@0.7.7",
+      "type": "library",
+      "name": "clap_lex",
+      "version": "0.7.7",
+      "purl": "pkg:cargo/clap_lex@0.7.7"
+    },
+    {
+      "bom-ref": "pkg:cargo/strsim@0.11.1",
+      "type": "library",
+      "name": "strsim",
+      "version": "0.11.1",
+      "purl": "pkg:cargo/strsim@0.11.1"
+    },
+    {
+      "bom-ref": "pkg:cargo/anstyle-parse@0.2.7",
+      "type": "library",
+      "name": "anstyle-parse",
+      "version": "0.2.7",
+      "purl": "pkg:cargo/anstyle-parse@0.2.7"
+    },
+    {
+      "bom-ref": "pkg:cargo/anstyle-query@1.1.6",
+      "type": "library",
+      "name": "anstyle-query",
+      "version": "1.1.6",
+      "purl": "pkg:cargo/anstyle-query@1.1.6"
+    },
+    {
+      "bom-ref": "pkg:cargo/anstyle-wincon@3.0.12",
+      "type": "library",
+      "name": "anstyle-wincon",
+      "version": "3.0.12",
+      "purl": "pkg:cargo/anstyle-wincon@3.0.12"
+    },
+    {
+      "bom-ref": "pkg:cargo/colorchoice@1.0.6",
+      "type": "library",
+      "name": "colorchoice",
+      "version": "1.0.6",
+      "purl": "pkg:cargo/colorchoice@1.0.6"
+    },
+    {
+      "bom-ref": "pkg:cargo/is_terminal_polyfill@1.70.2",
+      "type": "library",
+      "name": "is_terminal_polyfill",
+      "version": "1.70.2",
+      "purl": "pkg:cargo/is_terminal_polyfill@1.70.2"
+    },
+    {
+      "bom-ref": "pkg:cargo/utf8parse@0.2.2",
+      "type": "library",
+      "name": "utf8parse",
+      "version": "0.2.2",
+      "purl": "pkg:cargo/utf8parse@0.2.2"
+    },
+    {
+      "bom-ref": "pkg:cargo/once_cell_polyfill@1.70.2",
+      "type": "library",
+      "name": "once_cell_polyfill",
+      "version": "1.70.2",
+      "purl": "pkg:cargo/once_cell_polyfill@1.70.2"
+    },
+    {
+      "bom-ref": "pkg:cargo/windows-sys@0.101.0",
+      "type": "library",
+      "name": "windows-sys",
+      "version": "0.101.0",
+      "purl": "pkg:cargo/windows-sys@0.101.0"
+    },
+    {
+      "bom-ref": "pkg:cargo/windows-link@0.101.0",
+      "type": "library",
+      "name": "windows-link",
+      "version": "0.101.0",
+      "purl": "pkg:cargo/windows-link@0.101.0"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:cargo/clap@4.5.26",
+      "dependsOn": [
+        "pkg:cargo/clap_builder@4.5.26"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/clap_builder@4.5.26",
+      "dependsOn": [
+        "pkg:cargo/anstream@0.6.21",
+        "pkg:cargo/anstyle@1.0.15",
+        "pkg:cargo/clap_lex@0.7.7",
+        "pkg:cargo/strsim@0.11.1"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/anstream@0.6.21",
+      "dependsOn": [
+        "pkg:cargo/anstyle-parse@0.2.7",
+        "pkg:cargo/anstyle-query@1.1.6",
+        "pkg:cargo/anstyle-wincon@3.0.12",
+        "pkg:cargo/anstyle@1.0.15",
+        "pkg:cargo/colorchoice@1.0.6",
+        "pkg:cargo/is_terminal_polyfill@1.70.2",
+        "pkg:cargo/utf8parse@0.2.2"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/anstyle@1.0.15",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/clap_lex@0.7.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/strsim@0.11.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/anstyle-parse@0.2.7",
+      "dependsOn": [
+        "pkg:cargo/utf8parse@0.2.2"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/anstyle-query@1.1.6",
+      "dependsOn": [
+        "pkg:cargo/windows-sys@0.101.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/anstyle-wincon@3.0.12",
+      "dependsOn": [
+        "pkg:cargo/anstyle@1.0.15",
+        "pkg:cargo/once_cell_polyfill@1.70.2",
+        "pkg:cargo/windows-sys@0.101.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/colorchoice@1.0.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/is_terminal_polyfill@1.70.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/utf8parse@0.2.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/windows-sys@0.101.0",
+      "dependsOn": [
+        "pkg:cargo/windows-link@0.101.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/once_cell_polyfill@1.70.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/windows-link@0.101.0",
+      "dependsOn": []
+    }
+  ]
+}

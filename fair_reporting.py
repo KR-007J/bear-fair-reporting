@@ -15,7 +15,10 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
+import tempfile
 import time
+import tomllib
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -307,13 +310,146 @@ def _resolve_pypi_fallback(
     return "pypi_runtime_fallback", nodes
 
 
+def cargo_lock_to_cyclonedx_sbom(
+    lock_text: str,
+    root_name: str,
+    root_version: str,
+) -> dict[str, Any]:
+    """Convert Cargo.lock into a root-first CycloneDX 1.6 SBOM."""
+    parsed = tomllib.loads(lock_text)
+    packages = parsed.get("package") or []
+
+    by_key: dict[tuple[str, str], dict[str, Any]] = {}
+    by_name: dict[str, list[tuple[str, str]]] = defaultdict(list)
+    for pkg in packages:
+        pname = pkg.get("name")
+        pver = pkg.get("version")
+        if isinstance(pname, str) and isinstance(pver, str):
+            key = (pname, pver)
+            by_key[key] = pkg
+            by_name[pname].append(key)
+
+    root_key = (root_name, root_version)
+    if root_key not in by_key and by_name.get(root_name):
+        root_key = by_name[root_name][0]
+    if root_key not in by_key:
+        raise ValueError(f"Root crate {root_name}@{root_version} not found in Cargo.lock")
+
+    def _ref(key: tuple[str, str]) -> str:
+        return f"pkg:cargo/{key[0]}@{key[1]}"
+
+    def _resolve_dep(spec: str) -> tuple[str, str] | None:
+        parts = spec.split()
+        dname = parts[0]
+        if len(parts) >= 2 and (dname, parts[1]) in by_key:
+            return (dname, parts[1])
+        cands = by_name.get(dname) or []
+        return cands[0] if cands else None
+
+    depths: dict[tuple[str, str], int] = {root_key: 0}
+    queue: deque[tuple[str, str]] = deque([root_key])
+    dep_entries: list[dict[str, Any]] = []
+    while queue:
+        cur = queue.popleft()
+        cur_pkg = by_key[cur]
+        children: list[str] = []
+        for raw_dep in cur_pkg.get("dependencies") or []:
+            child = _resolve_dep(str(raw_dep))
+            if child is None:
+                continue
+            children.append(_ref(child))
+            if child not in depths:
+                depths[child] = depths[cur] + 1
+                queue.append(child)
+        dep_entries.append({"ref": _ref(cur), "dependsOn": sorted(set(children))})
+
+    components = [
+        {
+            "bom-ref": _ref(k),
+            "type": "library",
+            "name": k[0],
+            "version": k[1],
+            "purl": _ref(k),
+        }
+        for k, d in sorted(depths.items(), key=lambda kv: (kv[1], kv[0]))
+        if d > 0
+    ]
+
+    return {
+        "bomFormat": "CycloneDX",
+        "specVersion": "1.6",
+        "version": 1,
+        "metadata": {
+            "component": {
+                "bom-ref": _ref(root_key),
+                "type": "library",
+                "name": root_key[0],
+                "version": root_key[1],
+                "purl": _ref(root_key),
+            }
+        },
+        "components": components,
+        "dependencies": dep_entries,
+    }
+
+
+def _resolve_cargo_fallback(
+    name: str,
+    version: str,
+    sbom_dir: Path | None = None,
+) -> tuple[str, list[dict[str, Any]]]:
+    """Generate Cargo.lock -> CycloneDX 1.6 SBOM when deps.dev :dependencies returns 404."""
+    with tempfile.TemporaryDirectory() as td:
+        work = Path(td)
+        (work / "src").mkdir()
+        (work / "src" / "lib.rs").write_text("", encoding="utf-8")
+        (work / "Cargo.toml").write_text(
+            '[package]\nname = "bear-probe"\nversion = "0.1.0"\nedition = "2021"\nresolver = "2"\n\n'
+            f'[dependencies]\n{name} = "={version}"\n',
+            encoding="utf-8",
+        )
+        res = subprocess.run(
+            ["cargo", "generate-lockfile"],
+            cwd=str(work),
+            capture_output=True,
+            text=True,
+            timeout=60,
+            check=False,
+        )
+        lock_file = work / "Cargo.lock"
+        if res.returncode != 0 or not lock_file.is_file():
+            return "unavailable", []
+
+        sbom = cargo_lock_to_cyclonedx_sbom(lock_file.read_text(encoding="utf-8"), name, version)
+        if sbom_dir is not None:
+            sbom_dir.mkdir(parents=True, exist_ok=True)
+            (sbom_dir / f"cargo_{name}_{version}.cdx.json").write_text(
+                json.dumps(sbom, indent=2), encoding="utf-8"
+            )
+
+        ingested = ingest_cyclonedx_sbom(sbom)
+        nodes = [
+            {
+                "system": "cargo",
+                "name": n["name"],
+                "version": n["version"],
+                "depth": n["depth"],
+                "relation": "SELF" if n["depth"] == 0 else ("DIRECT" if n["depth"] == 1 else "INDIRECT"),
+            }
+            for n in ingested["nodes"]
+        ]
+        return "cargo_lockfile_sbom", nodes
+
+
 def resolve_root_graph(
     client: ResilientHTTPClient,
     system: str,
     name: str,
     version: str,
+    *,
+    sbom_dir: Path | None = None,
 ) -> dict[str, Any]:
-    """Resolve dependency graph via deps.dev :dependencies with PyPI runtime fallback."""
+    """Resolve dependency graph via deps.dev :dependencies with PyPI/Cargo fallbacks."""
     url = _depsdev_version_url(system, name, version, ":dependencies")
     code, body = client.get_json(url)
     if code == 200 and body and body.get("nodes"):
@@ -351,8 +487,17 @@ def resolve_root_graph(
             "nodes": nodes,
         }
 
-    if system.lower() == "pypi" and code == 404:
+    if system.lower() == "pypi":
         status, fb_nodes = _resolve_pypi_fallback(client, name, version)
+        return {
+            "root": {"system": system.lower(), "name": name, "version": version},
+            "graph_status": "ok" if status != "unavailable" else "unavailable",
+            "graph_source": status,
+            "nodes": fb_nodes,
+        }
+
+    if system.lower() == "cargo":
+        status, fb_nodes = _resolve_cargo_fallback(name, version, sbom_dir=sbom_dir)
         return {
             "root": {"system": system.lower(), "name": name, "version": version},
             "graph_status": "ok" if status != "unavailable" else "unavailable",
@@ -437,6 +582,7 @@ def fetch_scorecard_with_case_recovery(
 def collect_corpus(
     roots: list[tuple[str, str, str]],
     cache_dir: Path | None = None,
+    sbom_dir: Path | None = None,
     max_workers: int = 4,
 ) -> dict[str, Any]:
     """Collect live dependency graphs, SOURCE_REPO mappings, Scorecards, and OSVs."""
@@ -444,7 +590,10 @@ def collect_corpus(
 
     graphs: list[dict[str, Any]] = []
     with ThreadPoolExecutor(max_workers=max_workers) as pool:
-        futs = {pool.submit(resolve_root_graph, client, s, n, v): (s, n, v) for s, n, v in roots}
+        futs = {
+            pool.submit(resolve_root_graph, client, s, n, v, sbom_dir=sbom_dir): (s, n, v)
+            for s, n, v in roots
+        }
         for fut in as_completed(futs):
             graphs.append(fut.result())
     graphs.sort(key=lambda g: (g["root"]["system"], g["root"]["name"], g["root"]["version"]))
@@ -667,7 +816,8 @@ def main() -> int:
 
     args = parser.parse_args()
     if args.cmd == "collect":
-        snap = collect_corpus(DEFAULT_ROOTS, cache_dir=args.cache_dir)
+        sbom_dir = args.output.parent / "sboms"
+        snap = collect_corpus(DEFAULT_ROOTS, cache_dir=args.cache_dir, sbom_dir=sbom_dir)
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(snap, indent=2, sort_keys=True), encoding="utf-8")
         print(f"Collected {len(snap['graphs'])} roots -> {args.output}")

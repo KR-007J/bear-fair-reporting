@@ -1,10 +1,368 @@
 {
-  "collected_at": "2026-12-11T10:35:18Z",
+  "collected_at": "2026-12-12T11:41:19Z",
   "graphs": [
     {
-      "graph_source": "unavailable",
-      "graph_status": "unavailable",
-      "nodes": [],
+      "graph_source": "cargo_lockfile_sbom",
+      "graph_status": "ok",
+      "nodes": [
+        {
+          "depth": 0,
+          "name": "axum",
+          "relation": "SELF",
+          "system": "cargo",
+          "version": "0.8.1"
+        },
+        {
+          "depth": 1,
+          "name": "axum-core",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.5.6"
+        },
+        {
+          "depth": 1,
+          "name": "bytes",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.12.2"
+        },
+        {
+          "depth": 1,
+          "name": "form_urlencoded",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.2.3"
+        },
+        {
+          "depth": 1,
+          "name": "futures-util",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.3.34"
+        },
+        {
+          "depth": 1,
+          "name": "http-body-util",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.1.5"
+        },
+        {
+          "depth": 1,
+          "name": "http-body",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.1.0"
+        },
+        {
+          "depth": 1,
+          "name": "http",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.6.0"
+        },
+        {
+          "depth": 1,
+          "name": "hyper-util",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.1.22"
+        },
+        {
+          "depth": 1,
+          "name": "hyper",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.13.1"
+        },
+        {
+          "depth": 1,
+          "name": "itoa",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.0.19"
+        },
+        {
+          "depth": 1,
+          "name": "matchit",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.8.4"
+        },
+        {
+          "depth": 1,
+          "name": "memchr",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "2.8.4"
+        },
+        {
+          "depth": 1,
+          "name": "mime",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.3.18"
+        },
+        {
+          "depth": 1,
+          "name": "percent-encoding",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "2.3.2"
+        },
+        {
+          "depth": 1,
+          "name": "pin-project-lite",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.2.19"
+        },
+        {
+          "depth": 1,
+          "name": "rustversion",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.0.23"
+        },
+        {
+          "depth": 1,
+          "name": "serde",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.0.230"
+        },
+        {
+          "depth": 1,
+          "name": "serde_json",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.0.157"
+        },
+        {
+          "depth": 1,
+          "name": "serde_path_to_error",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.1.20"
+        },
+        {
+          "depth": 1,
+          "name": "serde_urlencoded",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.7.1"
+        },
+        {
+          "depth": 1,
+          "name": "sync_wrapper",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.0.3"
+        },
+        {
+          "depth": 1,
+          "name": "tokio",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.54.2"
+        },
+        {
+          "depth": 1,
+          "name": "tower-layer",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.3.3"
+        },
+        {
+          "depth": 1,
+          "name": "tower-service",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.3.3"
+        },
+        {
+          "depth": 1,
+          "name": "tower",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.5.3"
+        },
+        {
+          "depth": 1,
+          "name": "tracing",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.1.44"
+        },
+        {
+          "depth": 2,
+          "name": "atomic-waker",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.1.2"
+        },
+        {
+          "depth": 2,
+          "name": "futures-core",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.3.34"
+        },
+        {
+          "depth": 2,
+          "name": "futures-task",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.3.34"
+        },
+        {
+          "depth": 2,
+          "name": "httparse",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.10.1"
+        },
+        {
+          "depth": 2,
+          "name": "httpdate",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.3"
+        },
+        {
+          "depth": 2,
+          "name": "libc",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.191"
+        },
+        {
+          "depth": 2,
+          "name": "log",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.4.35"
+        },
+        {
+          "depth": 2,
+          "name": "mio",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.2.6"
+        },
+        {
+          "depth": 2,
+          "name": "ryu",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.23"
+        },
+        {
+          "depth": 2,
+          "name": "serde_core",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.230"
+        },
+        {
+          "depth": 2,
+          "name": "slab",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.4.12"
+        },
+        {
+          "depth": 2,
+          "name": "smallvec",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.16.6"
+        },
+        {
+          "depth": 2,
+          "name": "socket2",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.6.7"
+        },
+        {
+          "depth": 2,
+          "name": "tokio-macros",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.7.2"
+        },
+        {
+          "depth": 2,
+          "name": "tracing-core",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.1.37"
+        },
+        {
+          "depth": 2,
+          "name": "windows-sys",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.61.2"
+        },
+        {
+          "depth": 2,
+          "name": "zmij",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.23"
+        },
+        {
+          "depth": 3,
+          "name": "proc-macro2",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.107"
+        },
+        {
+          "depth": 3,
+          "name": "quote",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.47"
+        },
+        {
+          "depth": 3,
+          "name": "serde_derive",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.230"
+        },
+        {
+          "depth": 3,
+          "name": "syn",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "3.0.10"
+        },
+        {
+          "depth": 3,
+          "name": "wasi",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.11.1+wasi-snapshot-preview1"
+        },
+        {
+          "depth": 3,
+          "name": "windows-link",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.1"
+        },
+        {
+          "depth": 4,
+          "name": "unicode-ident",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.27"
+        }
+      ],
       "root": {
         "name": "axum",
         "system": "cargo",
@@ -12,9 +370,115 @@
       }
     },
     {
-      "graph_source": "unavailable",
-      "graph_status": "unavailable",
-      "nodes": [],
+      "graph_source": "cargo_lockfile_sbom",
+      "graph_status": "ok",
+      "nodes": [
+        {
+          "depth": 0,
+          "name": "clap",
+          "relation": "SELF",
+          "system": "cargo",
+          "version": "4.5.26"
+        },
+        {
+          "depth": 1,
+          "name": "clap_builder",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "4.5.26"
+        },
+        {
+          "depth": 2,
+          "name": "anstream",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.6.21"
+        },
+        {
+          "depth": 2,
+          "name": "anstyle",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.15"
+        },
+        {
+          "depth": 2,
+          "name": "clap_lex",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.7.7"
+        },
+        {
+          "depth": 2,
+          "name": "strsim",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.11.1"
+        },
+        {
+          "depth": 3,
+          "name": "anstyle-parse",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.7"
+        },
+        {
+          "depth": 3,
+          "name": "anstyle-query",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.1.6"
+        },
+        {
+          "depth": 3,
+          "name": "anstyle-wincon",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "3.0.12"
+        },
+        {
+          "depth": 3,
+          "name": "colorchoice",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.6"
+        },
+        {
+          "depth": 3,
+          "name": "is_terminal_polyfill",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.70.2"
+        },
+        {
+          "depth": 3,
+          "name": "utf8parse",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.2"
+        },
+        {
+          "depth": 4,
+          "name": "once_cell_polyfill",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.70.2"
+        },
+        {
+          "depth": 4,
+          "name": "windows-sys",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.101.0"
+        },
+        {
+          "depth": 5,
+          "name": "windows-link",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.101.0"
+        }
+      ],
       "root": {
         "name": "clap",
         "system": "cargo",
@@ -166,9 +630,45 @@
       }
     },
     {
-      "graph_source": "unavailable",
-      "graph_status": "unavailable",
-      "nodes": [],
+      "graph_source": "cargo_lockfile_sbom",
+      "graph_status": "ok",
+      "nodes": [
+        {
+          "depth": 0,
+          "name": "regex",
+          "relation": "SELF",
+          "system": "cargo",
+          "version": "1.11.1"
+        },
+        {
+          "depth": 1,
+          "name": "aho-corasick",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.1.5"
+        },
+        {
+          "depth": 1,
+          "name": "memchr",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "2.8.4"
+        },
+        {
+          "depth": 1,
+          "name": "regex-automata",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.4.19"
+        },
+        {
+          "depth": 1,
+          "name": "regex-syntax",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.8.12"
+        }
+      ],
       "root": {
         "name": "regex",
         "system": "cargo",
@@ -176,9 +676,1088 @@
       }
     },
     {
-      "graph_source": "unavailable",
-      "graph_status": "unavailable",
-      "nodes": [],
+      "graph_source": "cargo_lockfile_sbom",
+      "graph_status": "ok",
+      "nodes": [
+        {
+          "depth": 0,
+          "name": "reqwest",
+          "relation": "SELF",
+          "system": "cargo",
+          "version": "0.12.12"
+        },
+        {
+          "depth": 1,
+          "name": "base64",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.22.1"
+        },
+        {
+          "depth": 1,
+          "name": "bytes",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.12.2"
+        },
+        {
+          "depth": 1,
+          "name": "encoding_rs",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.8.44"
+        },
+        {
+          "depth": 1,
+          "name": "futures-core",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.3.34"
+        },
+        {
+          "depth": 1,
+          "name": "futures-util",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.3.34"
+        },
+        {
+          "depth": 1,
+          "name": "h2",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.4.21"
+        },
+        {
+          "depth": 1,
+          "name": "http-body-util",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.1.5"
+        },
+        {
+          "depth": 1,
+          "name": "http-body",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.1.0"
+        },
+        {
+          "depth": 1,
+          "name": "http",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.6.0"
+        },
+        {
+          "depth": 1,
+          "name": "hyper-rustls",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.27.10"
+        },
+        {
+          "depth": 1,
+          "name": "hyper-tls",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.6.0"
+        },
+        {
+          "depth": 1,
+          "name": "hyper-util",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.1.22"
+        },
+        {
+          "depth": 1,
+          "name": "hyper",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.13.1"
+        },
+        {
+          "depth": 1,
+          "name": "ipnet",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "2.12.3"
+        },
+        {
+          "depth": 1,
+          "name": "js-sys",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.3.107"
+        },
+        {
+          "depth": 1,
+          "name": "log",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.4.35"
+        },
+        {
+          "depth": 1,
+          "name": "mime",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.3.18"
+        },
+        {
+          "depth": 1,
+          "name": "native-tls",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.2.18"
+        },
+        {
+          "depth": 1,
+          "name": "once_cell",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.21.4"
+        },
+        {
+          "depth": 1,
+          "name": "percent-encoding",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "2.3.2"
+        },
+        {
+          "depth": 1,
+          "name": "pin-project-lite",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.2.19"
+        },
+        {
+          "depth": 1,
+          "name": "rustls-pemfile",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "2.2.0"
+        },
+        {
+          "depth": 1,
+          "name": "serde",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.0.230"
+        },
+        {
+          "depth": 1,
+          "name": "serde_json",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.0.157"
+        },
+        {
+          "depth": 1,
+          "name": "serde_urlencoded",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.7.1"
+        },
+        {
+          "depth": 1,
+          "name": "sync_wrapper",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.0.3"
+        },
+        {
+          "depth": 1,
+          "name": "system-configuration",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.6.1"
+        },
+        {
+          "depth": 1,
+          "name": "tokio-native-tls",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.3.1"
+        },
+        {
+          "depth": 1,
+          "name": "tokio",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.54.2"
+        },
+        {
+          "depth": 1,
+          "name": "tower-service",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.3.3"
+        },
+        {
+          "depth": 1,
+          "name": "tower",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.5.3"
+        },
+        {
+          "depth": 1,
+          "name": "url",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "2.5.9"
+        },
+        {
+          "depth": 1,
+          "name": "wasm-bindgen-futures",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.4.80"
+        },
+        {
+          "depth": 1,
+          "name": "wasm-bindgen",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.2.130"
+        },
+        {
+          "depth": 1,
+          "name": "web-sys",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.3.107"
+        },
+        {
+          "depth": 1,
+          "name": "windows-registry",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "0.2.0"
+        },
+        {
+          "depth": 2,
+          "name": "atomic-waker",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.1.2"
+        },
+        {
+          "depth": 2,
+          "name": "bitflags",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.13.2"
+        },
+        {
+          "depth": 2,
+          "name": "cfg-if",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.5"
+        },
+        {
+          "depth": 2,
+          "name": "core-foundation",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.9.4"
+        },
+        {
+          "depth": 2,
+          "name": "core_detect",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.0"
+        },
+        {
+          "depth": 2,
+          "name": "fnv",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.7"
+        },
+        {
+          "depth": 2,
+          "name": "form_urlencoded",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.2.3"
+        },
+        {
+          "depth": 2,
+          "name": "futures-channel",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.3.34"
+        },
+        {
+          "depth": 2,
+          "name": "futures-sink",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.3.34"
+        },
+        {
+          "depth": 2,
+          "name": "futures-task",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.3.34"
+        },
+        {
+          "depth": 2,
+          "name": "httparse",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.10.1"
+        },
+        {
+          "depth": 2,
+          "name": "idna",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.1.0"
+        },
+        {
+          "depth": 2,
+          "name": "indexmap",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.15.0"
+        },
+        {
+          "depth": 2,
+          "name": "itoa",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.19"
+        },
+        {
+          "depth": 2,
+          "name": "libc",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.191"
+        },
+        {
+          "depth": 2,
+          "name": "memchr",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.8.4"
+        },
+        {
+          "depth": 2,
+          "name": "mio",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.2.6"
+        },
+        {
+          "depth": 2,
+          "name": "multiversion_no_op",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.0"
+        },
+        {
+          "depth": 2,
+          "name": "openssl-probe",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.2"
+        },
+        {
+          "depth": 2,
+          "name": "openssl-sys",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.9.118"
+        },
+        {
+          "depth": 2,
+          "name": "openssl",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.10.82"
+        },
+        {
+          "depth": 2,
+          "name": "rustls-pki-types",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.16.0"
+        },
+        {
+          "depth": 2,
+          "name": "rustls",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.23.49"
+        },
+        {
+          "depth": 2,
+          "name": "rustversion",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.23"
+        },
+        {
+          "depth": 2,
+          "name": "ryu",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.23"
+        },
+        {
+          "depth": 2,
+          "name": "schannel",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.1.31"
+        },
+        {
+          "depth": 2,
+          "name": "scopeguard",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.2.0"
+        },
+        {
+          "depth": 2,
+          "name": "security-framework-sys",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.17.0"
+        },
+        {
+          "depth": 2,
+          "name": "security-framework",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "3.7.0"
+        },
+        {
+          "depth": 2,
+          "name": "serde_core",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.230"
+        },
+        {
+          "depth": 2,
+          "name": "simdutf8",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.1.5"
+        },
+        {
+          "depth": 2,
+          "name": "slab",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.4.12"
+        },
+        {
+          "depth": 2,
+          "name": "smallvec",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.16.6"
+        },
+        {
+          "depth": 2,
+          "name": "socket2",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.6.7"
+        },
+        {
+          "depth": 2,
+          "name": "system-configuration-sys",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.6.0"
+        },
+        {
+          "depth": 2,
+          "name": "tempfile",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "3.27.0"
+        },
+        {
+          "depth": 2,
+          "name": "tokio-rustls",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.26.6"
+        },
+        {
+          "depth": 2,
+          "name": "tokio-util",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.7.20"
+        },
+        {
+          "depth": 2,
+          "name": "tower-layer",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.3.3"
+        },
+        {
+          "depth": 2,
+          "name": "tracing",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.1.44"
+        },
+        {
+          "depth": 2,
+          "name": "want",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.3.2"
+        },
+        {
+          "depth": 2,
+          "name": "wasm-bindgen-macro",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.130"
+        },
+        {
+          "depth": 2,
+          "name": "wasm-bindgen-shared",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.130"
+        },
+        {
+          "depth": 2,
+          "name": "windows-result",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.0"
+        },
+        {
+          "depth": 2,
+          "name": "windows-strings",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.1.0"
+        },
+        {
+          "depth": 2,
+          "name": "windows-sys",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.61.2"
+        },
+        {
+          "depth": 2,
+          "name": "windows-targets",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.52.6"
+        },
+        {
+          "depth": 2,
+          "name": "zmij",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.23"
+        },
+        {
+          "depth": 3,
+          "name": "cc",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.14.0"
+        },
+        {
+          "depth": 3,
+          "name": "core-foundation-sys",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.8.7"
+        },
+        {
+          "depth": 3,
+          "name": "core-foundation",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.10.1"
+        },
+        {
+          "depth": 3,
+          "name": "equivalent",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.3"
+        },
+        {
+          "depth": 3,
+          "name": "fastrand",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.5.0"
+        },
+        {
+          "depth": 3,
+          "name": "foreign-types",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.3.2"
+        },
+        {
+          "depth": 3,
+          "name": "getrandom",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.4.4"
+        },
+        {
+          "depth": 3,
+          "name": "hashbrown",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.17.2"
+        },
+        {
+          "depth": 3,
+          "name": "idna_adapter",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.2.2"
+        },
+        {
+          "depth": 3,
+          "name": "openssl-macros",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.1.1"
+        },
+        {
+          "depth": 3,
+          "name": "pkg-config",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.3.34"
+        },
+        {
+          "depth": 3,
+          "name": "quote",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.47"
+        },
+        {
+          "depth": 3,
+          "name": "rustix",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.1.6"
+        },
+        {
+          "depth": 3,
+          "name": "rustls-webpki",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.103.17"
+        },
+        {
+          "depth": 3,
+          "name": "serde_derive",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.230"
+        },
+        {
+          "depth": 3,
+          "name": "subtle",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.6.1"
+        },
+        {
+          "depth": 3,
+          "name": "tracing-core",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.1.37"
+        },
+        {
+          "depth": 3,
+          "name": "try-lock",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.5"
+        },
+        {
+          "depth": 3,
+          "name": "unicode-ident",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.27"
+        },
+        {
+          "depth": 3,
+          "name": "utf8_iter",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.1.0"
+        },
+        {
+          "depth": 3,
+          "name": "vcpkg",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.15"
+        },
+        {
+          "depth": 3,
+          "name": "wasi",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.11.1+wasi-snapshot-preview1"
+        },
+        {
+          "depth": 3,
+          "name": "wasm-bindgen-macro-support",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.130"
+        },
+        {
+          "depth": 3,
+          "name": "windows-link",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.1"
+        },
+        {
+          "depth": 3,
+          "name": "windows_aarch64_gnullvm",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.52.6"
+        },
+        {
+          "depth": 3,
+          "name": "windows_aarch64_msvc",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.52.6"
+        },
+        {
+          "depth": 3,
+          "name": "windows_i686_gnu",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.52.6"
+        },
+        {
+          "depth": 3,
+          "name": "windows_i686_gnullvm",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.52.6"
+        },
+        {
+          "depth": 3,
+          "name": "windows_i686_msvc",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.52.6"
+        },
+        {
+          "depth": 3,
+          "name": "windows_x86_64_gnu",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.52.6"
+        },
+        {
+          "depth": 3,
+          "name": "windows_x86_64_gnullvm",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.52.6"
+        },
+        {
+          "depth": 3,
+          "name": "windows_x86_64_msvc",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.52.6"
+        },
+        {
+          "depth": 3,
+          "name": "zeroize",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.9.2"
+        },
+        {
+          "depth": 4,
+          "name": "bumpalo",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "3.20.4"
+        },
+        {
+          "depth": 4,
+          "name": "errno",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.3.15"
+        },
+        {
+          "depth": 4,
+          "name": "find-msvc-tools",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.1.18"
+        },
+        {
+          "depth": 4,
+          "name": "foreign-types-shared",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.1.1"
+        },
+        {
+          "depth": 4,
+          "name": "icu_normalizer",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.4.0"
+        },
+        {
+          "depth": 4,
+          "name": "icu_properties",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.4.0"
+        },
+        {
+          "depth": 4,
+          "name": "linux-raw-sys",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.12.1"
+        },
+        {
+          "depth": 4,
+          "name": "proc-macro2",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.107"
+        },
+        {
+          "depth": 4,
+          "name": "r-efi",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "7.2.0"
+        },
+        {
+          "depth": 4,
+          "name": "ring",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.17.14"
+        },
+        {
+          "depth": 4,
+          "name": "shlex",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.0.1"
+        },
+        {
+          "depth": 4,
+          "name": "syn",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.0.119"
+        },
+        {
+          "depth": 4,
+          "name": "syn",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "3.0.10"
+        },
+        {
+          "depth": 4,
+          "name": "untrusted",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.9.0"
+        },
+        {
+          "depth": 4,
+          "name": "utf_types",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.0"
+        },
+        {
+          "depth": 5,
+          "name": "displaydoc",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.7"
+        },
+        {
+          "depth": 5,
+          "name": "getrandom",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.17"
+        },
+        {
+          "depth": 5,
+          "name": "icu_collections",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.4.0"
+        },
+        {
+          "depth": 5,
+          "name": "icu_locale_core",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.4.0"
+        },
+        {
+          "depth": 5,
+          "name": "icu_normalizer_data",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.4.0"
+        },
+        {
+          "depth": 5,
+          "name": "icu_properties_data",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.4.0"
+        },
+        {
+          "depth": 5,
+          "name": "icu_provider",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.4.0"
+        },
+        {
+          "depth": 5,
+          "name": "windows-sys",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.52.0"
+        },
+        {
+          "depth": 5,
+          "name": "zerotrie",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.2.5"
+        },
+        {
+          "depth": 5,
+          "name": "zerovec",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.11.9"
+        },
+        {
+          "depth": 6,
+          "name": "litemap",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.8.3"
+        },
+        {
+          "depth": 6,
+          "name": "potential_utf",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.1.6"
+        },
+        {
+          "depth": 6,
+          "name": "tinystr",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.8.5"
+        },
+        {
+          "depth": 6,
+          "name": "writeable",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.6.4"
+        },
+        {
+          "depth": 6,
+          "name": "yoke",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.8.4"
+        },
+        {
+          "depth": 6,
+          "name": "zerofrom",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.1.8"
+        },
+        {
+          "depth": 6,
+          "name": "zerovec-derive",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.11.7"
+        },
+        {
+          "depth": 7,
+          "name": "stable_deref_trait",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.2.1"
+        },
+        {
+          "depth": 7,
+          "name": "yoke-derive",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.8.4"
+        },
+        {
+          "depth": 7,
+          "name": "zerofrom-derive",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.1.8"
+        },
+        {
+          "depth": 8,
+          "name": "synstructure",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "0.14.0"
+        }
+      ],
       "root": {
         "name": "reqwest",
         "system": "cargo",
@@ -186,9 +1765,52 @@
       }
     },
     {
-      "graph_source": "unavailable",
-      "graph_status": "unavailable",
-      "nodes": [],
+      "graph_source": "cargo_lockfile_sbom",
+      "graph_status": "ok",
+      "nodes": [
+        {
+          "depth": 0,
+          "name": "serde",
+          "relation": "SELF",
+          "system": "cargo",
+          "version": "1.0.217"
+        },
+        {
+          "depth": 1,
+          "name": "serde_derive",
+          "relation": "DIRECT",
+          "system": "cargo",
+          "version": "1.0.217"
+        },
+        {
+          "depth": 2,
+          "name": "proc-macro2",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.107"
+        },
+        {
+          "depth": 2,
+          "name": "quote",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.47"
+        },
+        {
+          "depth": 2,
+          "name": "syn",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "2.0.119"
+        },
+        {
+          "depth": 3,
+          "name": "unicode-ident",
+          "relation": "INDIRECT",
+          "system": "cargo",
+          "version": "1.0.27"
+        }
+      ],
       "root": {
         "name": "serde",
         "system": "cargo",
@@ -4849,17 +6471,26 @@
   "osv": {
     "cargo:addr2line@0.27.1": [],
     "cargo:adler2@2.0.1": [],
+    "cargo:aho-corasick@1.1.5": [],
+    "cargo:anstream@0.6.21": [],
+    "cargo:anstyle-parse@0.2.7": [],
+    "cargo:anstyle-query@1.1.6": [],
+    "cargo:anstyle-wincon@3.0.12": [],
+    "cargo:anstyle@1.0.15": [],
     "cargo:async-stream-impl@0.3.6": [],
     "cargo:async-stream@0.3.6": [],
     "cargo:async-trait@0.1.89": [],
+    "cargo:atomic-waker@1.1.2": [],
     "cargo:atty@0.2.14": [
       "GHSA-g98v-hv3f-hcfr",
       "RUSTSEC-2021-0145",
       "RUSTSEC-2024-0375"
     ],
     "cargo:autocfg@1.5.1": [],
+    "cargo:axum-core@0.5.6": [],
     "cargo:axum@0.8.1": [],
     "cargo:backtrace@0.3.77": [],
+    "cargo:base64@0.22.1": [],
     "cargo:bincode@1.3.3": [
       "RUSTSEC-2025-0141"
     ],
@@ -4869,11 +6500,19 @@
     "cargo:bytes@1.12.2": [],
     "cargo:cast@0.3.0": [],
     "cargo:cc@1.13.0": [],
+    "cargo:cc@1.14.0": [],
     "cargo:cfg-if@1.0.5": [],
     "cargo:cfg_aliases@0.2.2": [],
     "cargo:clap@2.34.0": [],
     "cargo:clap@4.5.26": [],
+    "cargo:clap_builder@4.5.26": [],
+    "cargo:clap_lex@0.7.7": [],
+    "cargo:colorchoice@1.0.6": [],
     "cargo:console_error_panic_hook@0.1.7": [],
+    "cargo:core-foundation-sys@0.8.7": [],
+    "cargo:core-foundation@0.10.1": [],
+    "cargo:core-foundation@0.9.4": [],
+    "cargo:core_detect@1.0.0": [],
     "cargo:criterion-plot@0.4.5": [],
     "cargo:criterion@0.3.6": [],
     "cargo:crossbeam-deque@0.8.8": [],
@@ -4881,11 +6520,19 @@
     "cargo:crossbeam-utils@0.8.23": [],
     "cargo:csv-core@0.1.13": [],
     "cargo:csv@1.3.1": [],
+    "cargo:displaydoc@0.2.7": [],
     "cargo:downcast@0.11.0": [],
     "cargo:either@1.19.0": [],
+    "cargo:encoding_rs@0.8.44": [],
+    "cargo:equivalent@1.0.3": [],
     "cargo:errno@0.3.15": [],
     "cargo:fastrand@2.5.0": [],
     "cargo:find-msvc-tools@0.1.17": [],
+    "cargo:find-msvc-tools@0.1.18": [],
+    "cargo:fnv@1.0.7": [],
+    "cargo:foreign-types-shared@0.1.1": [],
+    "cargo:foreign-types@0.3.2": [],
+    "cargo:form_urlencoded@1.2.3": [],
     "cargo:fragile@2.1.0": [],
     "cargo:futures-channel@0.3.34": [],
     "cargo:futures-core@0.3.34": [],
@@ -4900,8 +6547,31 @@
     "cargo:getrandom@0.2.17": [],
     "cargo:getrandom@0.4.4": [],
     "cargo:gimli@0.34.0": [],
+    "cargo:h2@0.4.21": [],
     "cargo:half@1.8.3": [],
+    "cargo:hashbrown@0.17.2": [],
     "cargo:hermit-abi@0.1.19": [],
+    "cargo:http-body-util@0.1.5": [],
+    "cargo:http-body@1.1.0": [],
+    "cargo:http@1.6.0": [],
+    "cargo:httparse@1.10.1": [],
+    "cargo:httpdate@1.0.3": [],
+    "cargo:hyper-rustls@0.27.10": [],
+    "cargo:hyper-tls@0.6.0": [],
+    "cargo:hyper-util@0.1.22": [],
+    "cargo:hyper@1.13.1": [],
+    "cargo:icu_collections@2.4.0": [],
+    "cargo:icu_locale_core@2.4.0": [],
+    "cargo:icu_normalizer@2.4.0": [],
+    "cargo:icu_normalizer_data@2.4.0": [],
+    "cargo:icu_properties@2.4.0": [],
+    "cargo:icu_properties_data@2.4.0": [],
+    "cargo:icu_provider@2.4.0": [],
+    "cargo:idna@1.1.0": [],
+    "cargo:idna_adapter@1.2.2": [],
+    "cargo:indexmap@2.15.0": [],
+    "cargo:ipnet@2.12.3": [],
+    "cargo:is_terminal_polyfill@1.70.2": [],
     "cargo:itertools@0.10.5": [],
     "cargo:itoa@1.0.19": [],
     "cargo:js-sys@0.3.107": [],
@@ -4911,35 +6581,49 @@
     "cargo:libm@0.1.4": [],
     "cargo:libm@0.2.16": [],
     "cargo:linux-raw-sys@0.12.1": [],
+    "cargo:litemap@0.8.3": [],
     "cargo:lock_api@0.4.14": [],
     "cargo:log@0.4.35": [],
     "cargo:loom@0.7.3": [],
     "cargo:matchers@0.1.0": [],
+    "cargo:matchit@0.8.4": [],
     "cargo:memchr@2.8.4": [],
     "cargo:memoffset@0.9.1": [],
+    "cargo:mime@0.3.18": [],
     "cargo:minicov@0.3.9": [],
     "cargo:miniz_oxide@0.9.1": [],
     "cargo:mio-aio@0.9.0": [],
     "cargo:mio@0.8.11": [],
     "cargo:mio@1.2.5": [],
+    "cargo:mio@1.2.6": [],
     "cargo:mockall@0.11.4": [],
     "cargo:mockall_derive@0.11.4": [],
+    "cargo:multiversion_no_op@1.0.0": [],
+    "cargo:native-tls@0.2.18": [],
     "cargo:nix@0.29.0": [],
     "cargo:nu-ansi-term@0.50.3": [],
     "cargo:num-traits@0.2.19": [],
     "cargo:object@0.40.0": [],
     "cargo:once_cell@1.21.4": [],
+    "cargo:once_cell_polyfill@1.70.2": [],
     "cargo:oorandom@11.1.5": [],
+    "cargo:openssl-macros@0.1.1": [],
+    "cargo:openssl-probe@0.2.2": [],
+    "cargo:openssl-sys@0.9.118": [],
+    "cargo:openssl@0.10.82": [],
     "cargo:packed_simd_2@0.3.8": [],
     "cargo:parking_lot@0.12.5": [],
     "cargo:parking_lot_core@0.9.12": [],
+    "cargo:percent-encoding@2.3.2": [],
     "cargo:pin-project-lite@0.2.19": [],
     "cargo:pin-utils@0.1.1": [
       "RUSTSEC-2026-0441"
     ],
+    "cargo:pkg-config@0.3.34": [],
     "cargo:plotters-backend@0.3.7": [],
     "cargo:plotters-svg@0.3.7": [],
     "cargo:plotters@0.3.7": [],
+    "cargo:potential_utf@0.1.6": [],
     "cargo:ppv-lite86@0.2.21": [],
     "cargo:predicates-core@1.0.10": [],
     "cargo:predicates-tree@1.0.13": [],
@@ -4964,56 +6648,94 @@
     "cargo:rayon@1.12.0": [],
     "cargo:redox_syscall@0.5.18": [],
     "cargo:regex-automata@0.1.10": [],
+    "cargo:regex-automata@0.4.19": [],
     "cargo:regex-syntax@0.6.29": [],
     "cargo:regex-syntax@0.7.5": [],
+    "cargo:regex-syntax@0.8.12": [],
     "cargo:regex@1.11.1": [],
     "cargo:regex@1.8.4": [],
     "cargo:reqwest@0.12.12": [],
+    "cargo:ring@0.17.14": [],
     "cargo:rustc-demangle@0.1.28": [],
     "cargo:rustix@1.1.6": [],
+    "cargo:rustls-pemfile@2.2.0": [
+      "RUSTSEC-2025-0134"
+    ],
+    "cargo:rustls-pki-types@1.16.0": [],
+    "cargo:rustls-webpki@0.103.17": [],
+    "cargo:rustls@0.23.49": [],
     "cargo:rustversion@1.0.23": [],
     "cargo:ryu@1.0.23": [],
     "cargo:same-file@1.0.6": [],
+    "cargo:schannel@0.1.31": [],
     "cargo:scoped-tls@1.0.1": [],
     "cargo:scopeguard@1.2.0": [],
+    "cargo:security-framework-sys@2.17.0": [],
+    "cargo:security-framework@3.7.0": [],
     "cargo:serde@1.0.195": [],
     "cargo:serde@1.0.210": [],
     "cargo:serde@1.0.217": [],
+    "cargo:serde@1.0.230": [],
     "cargo:serde_cbor@0.11.2": [
       "RUSTSEC-2021-0127"
     ],
+    "cargo:serde_core@1.0.230": [],
     "cargo:serde_derive@1.0.195": [],
     "cargo:serde_derive@1.0.210": [],
+    "cargo:serde_derive@1.0.217": [],
+    "cargo:serde_derive@1.0.230": [],
     "cargo:serde_json@1.0.143": [
       "RUSTSEC-2026-0649",
       "RUSTSEC-2026-0650",
       "RUSTSEC-2026-0659"
     ],
+    "cargo:serde_json@1.0.157": [],
+    "cargo:serde_path_to_error@0.1.20": [],
+    "cargo:serde_urlencoded@0.7.1": [],
     "cargo:shlex@2.0.1": [],
     "cargo:signal-hook-registry@1.4.9": [],
+    "cargo:simdutf8@0.1.5": [],
     "cargo:slab@0.4.12": [],
     "cargo:smallvec@1.16.6": [],
     "cargo:socket2@0.5.10": [],
+    "cargo:socket2@0.6.7": [],
+    "cargo:stable_deref_trait@1.2.1": [],
+    "cargo:strsim@0.11.1": [],
+    "cargo:subtle@2.6.1": [],
     "cargo:syn@1.0.109": [],
     "cargo:syn@2.0.119": [],
     "cargo:syn@2.0.56": [],
     "cargo:syn@3.0.10": [],
+    "cargo:sync_wrapper@1.0.3": [],
+    "cargo:synstructure@0.14.0": [],
+    "cargo:system-configuration-sys@0.6.0": [],
+    "cargo:system-configuration@0.6.1": [],
     "cargo:tempfile@3.27.0": [],
     "cargo:termtree@0.5.1": [],
     "cargo:textwrap@0.11.0": [],
     "cargo:thread_local@1.1.10": [],
+    "cargo:tinystr@0.8.5": [],
     "cargo:tinytemplate@1.2.1": [],
     "cargo:tokio-macros@2.5.0": [],
+    "cargo:tokio-macros@2.7.2": [],
+    "cargo:tokio-native-tls@0.3.1": [],
+    "cargo:tokio-rustls@0.26.6": [],
     "cargo:tokio-stream@0.1.19": [],
     "cargo:tokio-test@0.4.6": [],
+    "cargo:tokio-util@0.7.20": [],
     "cargo:tokio@1.43.0": [
       "GHSA-rr8g-9fpq-6wmg",
       "RUSTSEC-2025-0023",
       "RUSTSEC-2026-0386"
     ],
     "cargo:tokio@1.54.1": [],
+    "cargo:tokio@1.54.2": [],
+    "cargo:tower-layer@0.3.3": [],
+    "cargo:tower-service@0.3.3": [],
+    "cargo:tower@0.5.3": [],
     "cargo:tracing-attributes@0.1.31": [],
     "cargo:tracing-core@0.1.36": [],
+    "cargo:tracing-core@0.1.37": [],
     "cargo:tracing-mock@0.1.0-beta.1": [],
     "cargo:tracing-subscriber@0.3.19": [
       "GHSA-xwfj-jgwm-7wp5",
@@ -5021,10 +6743,18 @@
     ],
     "cargo:tracing@0.1.41": [],
     "cargo:tracing@0.1.44": [],
+    "cargo:try-lock@0.2.5": [],
     "cargo:unarray@0.1.4": [],
     "cargo:unicode-ident@1.0.27": [],
     "cargo:unicode-width@0.1.14": [],
+    "cargo:untrusted@0.9.0": [],
+    "cargo:url@2.5.9": [],
+    "cargo:utf8_iter@1.1.0": [],
+    "cargo:utf8parse@0.2.2": [],
+    "cargo:utf_types@1.0.0": [],
+    "cargo:vcpkg@0.2.15": [],
     "cargo:walkdir@2.5.1": [],
+    "cargo:want@0.3.2": [],
     "cargo:wasi@0.11.1+wasi-snapshot-preview1": [],
     "cargo:wasm-bindgen-futures@0.4.64": [],
     "cargo:wasm-bindgen-futures@0.4.80": [],
@@ -5049,9 +6779,14 @@
     "cargo:winapi@0.3.9": [],
     "cargo:windows-core@0.100.0": [],
     "cargo:windows-link@0.100.0": [],
+    "cargo:windows-link@0.101.0": [],
     "cargo:windows-link@0.2.1": [],
+    "cargo:windows-registry@0.2.0": [],
     "cargo:windows-result@0.100.0": [],
+    "cargo:windows-result@0.2.0": [],
+    "cargo:windows-strings@0.1.0": [],
     "cargo:windows-strings@0.100.0": [],
+    "cargo:windows-sys@0.101.0": [],
     "cargo:windows-sys@0.48.0": [],
     "cargo:windows-sys@0.52.0": [],
     "cargo:windows-sys@0.61.2": [],
@@ -5072,8 +6807,18 @@
     "cargo:windows_x86_64_gnullvm@0.52.6": [],
     "cargo:windows_x86_64_msvc@0.48.5": [],
     "cargo:windows_x86_64_msvc@0.52.6": [],
+    "cargo:writeable@0.6.4": [],
+    "cargo:yoke-derive@0.8.4": [],
+    "cargo:yoke@0.8.4": [],
     "cargo:zerocopy-derive@0.8.66": [],
     "cargo:zerocopy@0.8.66": [],
+    "cargo:zerofrom-derive@0.1.8": [],
+    "cargo:zerofrom@0.1.8": [],
+    "cargo:zeroize@1.9.2": [],
+    "cargo:zerotrie@0.2.5": [],
+    "cargo:zerovec-derive@0.11.7": [],
+    "cargo:zerovec@0.11.9": [],
+    "cargo:zmij@1.0.23": [],
     "npm:@eslint-community/eslint-utils@4.10.1": [],
     "npm:@eslint-community/regexpp@4.12.3": [],
     "npm:@eslint/config-array@0.19.2": [],
@@ -5608,6 +7353,15 @@
     }
   ],
   "scorecards": {
+    "github.com/Actyx/sync_wrapper": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/Actyx/sync_wrapper",
+      "resolved_repo": "github.com/Actyx/sync_wrapper",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
     "github.com/Amanieu/minicov": {
       "case_recovered": false,
       "checks": {},
@@ -5686,6 +7440,31 @@
       "repo": "github.com/BridgeAR/safe-stable-stringify",
       "resolved_repo": "github.com/BridgeAR/safe-stable-stringify",
       "score": 4,
+      "status": "ok",
+      "unknown_checks": [
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/BurntSushi/aho-corasick": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 1,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 10,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 10,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 10
+      },
+      "repo": "github.com/BurntSushi/aho-corasick",
+      "resolved_repo": "github.com/BurntSushi/aho-corasick",
+      "score": 5.3,
       "status": "ok",
       "unknown_checks": [
         "Packaging",
@@ -5960,6 +7739,31 @@
         "Signed-Releases"
       ]
     },
+    "github.com/RustCrypto/utils": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 3,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 0,
+        "Maintained": 10,
+        "Packaging": 10,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 10,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/RustCrypto/utils",
+      "resolved_repo": "github.com/RustCrypto/utils",
+      "score": 4.8,
+      "status": "ok",
+      "unknown_checks": [
+        "Signed-Releases"
+      ]
+    },
     "github.com/Stebalien/tempfile": {
       "case_recovered": false,
       "checks": {
@@ -6217,6 +8021,31 @@
         "Branch-Protection",
         "Packaging",
         "Signed-Releases"
+      ]
+    },
+    "github.com/alacritty/vte": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 10,
+        "Fuzzing": 10,
+        "License": 10,
+        "Maintained": 5,
+        "SAST": 0,
+        "Security-Policy": 0
+      },
+      "repo": "github.com/alacritty/vte",
+      "resolved_repo": "github.com/alacritty/vte",
+      "score": 6.2,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Dangerous-Workflow",
+        "Packaging",
+        "Pinned-Dependencies",
+        "Signed-Releases",
+        "Token-Permissions"
       ]
     },
     "github.com/alexcrichton/scoped-tls": {
@@ -6487,6 +8316,56 @@
       "score": 3.7,
       "status": "ok",
       "unknown_checks": [
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/briansmith/ring": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 2,
+        "Code-Review": 1,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 9,
+        "Maintained": 3,
+        "Pinned-Dependencies": 10,
+        "SAST": 0,
+        "Security-Policy": 9,
+        "Token-Permissions": 10
+      },
+      "repo": "github.com/briansmith/ring",
+      "resolved_repo": "github.com/briansmith/ring",
+      "score": 6.2,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/briansmith/untrusted": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 0,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 9,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 10
+      },
+      "repo": "github.com/briansmith/untrusted",
+      "resolved_repo": "github.com/briansmith/untrusted",
+      "score": 4.2,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
         "Packaging",
         "Signed-Releases"
       ]
@@ -6952,6 +8831,31 @@
         "Signed-Releases"
       ]
     },
+    "github.com/dalek-cryptography/subtle": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 2,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 10,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/dalek-cryptography/subtle",
+      "resolved_repo": "github.com/dalek-cryptography/subtle",
+      "score": 4.1,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
     "github.com/davidmarkclements/atomic-sleep": {
       "case_recovered": false,
       "checks": {
@@ -7227,6 +9131,31 @@
         "Signed-Releases"
       ]
     },
+    "github.com/dtolnay/path-to-error": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 0,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 3,
+        "Token-Permissions": 10
+      },
+      "repo": "github.com/dtolnay/path-to-error",
+      "resolved_repo": "github.com/dtolnay/path-to-error",
+      "score": 4,
+      "status": "ok",
+      "unknown_checks": [
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
     "github.com/dtolnay/proc-macro2": {
       "case_recovered": false,
       "checks": {
@@ -7376,6 +9305,15 @@
         "Packaging",
         "Signed-Releases"
       ]
+    },
+    "github.com/dtolnay/zmij": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/dtolnay/zmij",
+      "resolved_repo": "github.com/dtolnay/zmij",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
     },
     "github.com/encode/httpcore": {
       "case_recovered": false,
@@ -8732,6 +10670,83 @@
         "Signed-Releases"
       ]
     },
+    "github.com/hsivonen/encoding_rs": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 2,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 10,
+        "License": 9,
+        "Maintained": 10,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/hsivonen/encoding_rs",
+      "resolved_repo": "github.com/hsivonen/encoding_rs",
+      "score": 4.7,
+      "status": "ok",
+      "unknown_checks": [
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/hsivonen/idna_adapter": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/hsivonen/idna_adapter",
+      "resolved_repo": "github.com/hsivonen/idna_adapter",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
+    "github.com/hsivonen/multiversion_no_op": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/hsivonen/multiversion_no_op",
+      "resolved_repo": "github.com/hsivonen/multiversion_no_op",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
+    "github.com/hsivonen/utf8_iter": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 0,
+        "Fuzzing": 10,
+        "License": 9,
+        "Maintained": 10,
+        "SAST": 0,
+        "Security-Policy": 0
+      },
+      "repo": "github.com/hsivonen/utf8_iter",
+      "resolved_repo": "github.com/hsivonen/utf8_iter",
+      "score": 4.5,
+      "status": "ok",
+      "unknown_checks": [
+        "Dangerous-Workflow",
+        "Packaging",
+        "Pinned-Dependencies",
+        "Signed-Releases",
+        "Token-Permissions"
+      ]
+    },
+    "github.com/hsivonen/utf_types": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/hsivonen/utf_types",
+      "resolved_repo": "github.com/hsivonen/utf_types",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
     "github.com/hughsk/flat": {
       "case_recovered": false,
       "checks": {
@@ -8780,6 +10795,224 @@
       "checks": {},
       "repo": "github.com/humanwhocodes/retry",
       "resolved_repo": "github.com/humanwhocodes/retry",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
+    "github.com/hyperium/h2": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 4,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 10,
+        "License": 10,
+        "Maintained": 10,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 9,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/hyperium/h2",
+      "resolved_repo": "github.com/hyperium/h2",
+      "score": 6.2,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/hyperium/http": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 4,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 10,
+        "License": 10,
+        "Maintained": 10,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 9,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/hyperium/http",
+      "resolved_repo": "github.com/hyperium/http",
+      "score": 6.2,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/hyperium/http-body": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 7,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 8,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 9,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/hyperium/http-body",
+      "resolved_repo": "github.com/hyperium/http-body",
+      "score": 5.5,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/hyperium/hyper": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 8,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 10,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 10,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/hyperium/hyper",
+      "resolved_repo": "github.com/hyperium/hyper",
+      "score": 5.9,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/hyperium/hyper-tls": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 4,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 9,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/hyperium/hyper-tls",
+      "resolved_repo": "github.com/hyperium/hyper-tls",
+      "score": 4.2,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/hyperium/hyper-util": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/hyperium/hyper-util",
+      "resolved_repo": "github.com/hyperium/hyper-util",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
+    "github.com/hyperium/mime": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 1,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 0,
+        "SAST": 0,
+        "Security-Policy": 9
+      },
+      "repo": "github.com/hyperium/mime",
+      "resolved_repo": "github.com/hyperium/mime",
+      "score": 3,
+      "status": "ok",
+      "unknown_checks": [
+        "Dangerous-Workflow",
+        "Packaging",
+        "Pinned-Dependencies",
+        "Signed-Releases",
+        "Token-Permissions"
+      ]
+    },
+    "github.com/ibraheemdev/matchit": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 4,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 10,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 10
+      },
+      "repo": "github.com/ibraheemdev/matchit",
+      "resolved_repo": "github.com/ibraheemdev/matchit",
+      "score": 4.9,
+      "status": "ok",
+      "unknown_checks": [
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/indexmap-rs/equivalent": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 2,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 2,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/indexmap-rs/equivalent",
+      "resolved_repo": "github.com/indexmap-rs/equivalent",
+      "score": 3.5,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/indexmap-rs/indexmap": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/indexmap-rs/indexmap",
+      "resolved_repo": "github.com/indexmap-rs/indexmap",
       "score": null,
       "status": "not_found",
       "unknown_checks": []
@@ -10226,6 +12459,31 @@
         "Token-Permissions"
       ]
     },
+    "github.com/kornelski/rust-security-framework": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 0,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/kornelski/rust-security-framework",
+      "resolved_repo": "github.com/kornelski/rust-security-framework",
+      "score": 2.8,
+      "status": "ok",
+      "unknown_checks": [
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
     "github.com/kpdecker/jsdiff": {
       "case_recovered": false,
       "checks": {
@@ -10247,6 +12505,31 @@
         "Packaging",
         "Pinned-Dependencies",
         "SAST",
+        "Signed-Releases",
+        "Token-Permissions"
+      ]
+    },
+    "github.com/krisprice/ipnet": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 2,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 4,
+        "SAST": 0,
+        "Security-Policy": 0
+      },
+      "repo": "github.com/krisprice/ipnet",
+      "resolved_repo": "github.com/krisprice/ipnet",
+      "score": 2.9,
+      "status": "ok",
+      "unknown_checks": [
+        "Dangerous-Workflow",
+        "Packaging",
+        "Pinned-Dependencies",
         "Signed-Releases",
         "Token-Permissions"
       ]
@@ -10604,6 +12887,31 @@
         "Signed-Releases"
       ]
     },
+    "github.com/marshallpierce/rust-base64": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 2,
+        "Fuzzing": 10,
+        "License": 10,
+        "Maintained": 10,
+        "SAST": 0,
+        "Security-Policy": 0
+      },
+      "repo": "github.com/marshallpierce/rust-base64",
+      "resolved_repo": "github.com/marshallpierce/rust-base64",
+      "score": 5.6,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Dangerous-Workflow",
+        "Packaging",
+        "Pinned-Dependencies",
+        "Signed-Releases",
+        "Token-Permissions"
+      ]
+    },
     "github.com/mathiasbynens/emoji-regex": {
       "case_recovered": false,
       "checks": {
@@ -10698,6 +13006,31 @@
       "repo": "github.com/matklad/once_cell",
       "resolved_repo": "github.com/matklad/once_cell",
       "score": 4,
+      "status": "ok",
+      "unknown_checks": [
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/mcgoo/vcpkg-rs": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 10,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/mcgoo/vcpkg-rs",
+      "resolved_repo": "github.com/mcgoo/vcpkg-rs",
+      "score": 3.8,
       "status": "ok",
       "unknown_checks": [
         "Packaging",
@@ -11063,6 +13396,56 @@
         "Signed-Releases"
       ]
     },
+    "github.com/mullvad/system-configuration-rs": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 5,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 0,
+        "Maintained": 0,
+        "Pinned-Dependencies": 6,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 10
+      },
+      "repo": "github.com/mullvad/system-configuration-rs",
+      "resolved_repo": "github.com/mullvad/system-configuration-rs",
+      "score": 4.4,
+      "status": "ok",
+      "unknown_checks": [
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/mystor/synstructure": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 4,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/mystor/synstructure",
+      "resolved_repo": "github.com/mystor/synstructure",
+      "score": 3.2,
+      "status": "ok",
+      "unknown_checks": [
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
     "github.com/nfriedly/set-cookie-parser": {
       "case_recovered": false,
       "checks": {
@@ -11156,6 +13539,31 @@
       "repo": "github.com/nodeca/js-yaml",
       "resolved_repo": "github.com/nodeca/js-yaml",
       "score": 6.7,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/nox/serde_urlencoded": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 9,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 10,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/nox/serde_urlencoded",
+      "resolved_repo": "github.com/nox/serde_urlencoded",
+      "score": 4.9,
       "status": "ok",
       "unknown_checks": [
         "Branch-Protection",
@@ -11718,6 +14126,24 @@
       "status": "not_found",
       "unknown_checks": []
     },
+    "github.com/polyfill-rs/is_terminal_polyfill": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/polyfill-rs/is_terminal_polyfill",
+      "resolved_repo": "github.com/polyfill-rs/is_terminal_polyfill",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
+    "github.com/polyfill-rs/once_cell_polyfill": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/polyfill-rs/once_cell_polyfill",
+      "resolved_repo": "github.com/polyfill-rs/once_cell_polyfill",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
     "github.com/proptest-rs/proptest": {
       "case_recovered": false,
       "checks": {},
@@ -11845,6 +14271,31 @@
         "Token-Permissions"
       ]
     },
+    "github.com/pyfisch/httpdate": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 1,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 10,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/pyfisch/httpdate",
+      "resolved_repo": "github.com/pyfisch/httpdate",
+      "score": 3.6,
+      "status": "ok",
+      "unknown_checks": [
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
     "github.com/pygments/pygments": {
       "case_recovered": false,
       "checks": {
@@ -11945,6 +14396,15 @@
         "Signed-Releases"
       ]
     },
+    "github.com/rapidfuzz/strsim-rs": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/rapidfuzz/strsim-rs",
+      "resolved_repo": "github.com/rapidfuzz/strsim-rs",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
     "github.com/rayon-rs/either": {
       "case_recovered": false,
       "checks": {},
@@ -11997,6 +14457,31 @@
       "repo": "github.com/retep998/winapi-rs",
       "resolved_repo": "github.com/retep998/winapi-rs",
       "score": 2.5,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/rust-cli/anstyle": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 2,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 0,
+        "Maintained": 10,
+        "Pinned-Dependencies": 10,
+        "SAST": 9,
+        "Security-Policy": 0,
+        "Token-Permissions": 10
+      },
+      "repo": "github.com/rust-cli/anstyle",
+      "resolved_repo": "github.com/rust-cli/anstyle",
+      "score": 6.7,
       "status": "ok",
       "unknown_checks": [
         "Branch-Protection",
@@ -12204,6 +14689,31 @@
         "Signed-Releases"
       ]
     },
+    "github.com/rust-lang/hashbrown": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 4,
+        "CII-Best-Practices": 0,
+        "Code-Review": 6,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 10,
+        "Pinned-Dependencies": 10,
+        "SAST": 0,
+        "Security-Policy": 10,
+        "Token-Permissions": 10
+      },
+      "repo": "github.com/rust-lang/hashbrown",
+      "resolved_repo": "github.com/rust-lang/hashbrown",
+      "score": 7.2,
+      "status": "ok",
+      "unknown_checks": [
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
     "github.com/rust-lang/libc": {
       "case_recovered": false,
       "checks": {
@@ -12288,6 +14798,31 @@
       "status": "not_found",
       "unknown_checks": []
     },
+    "github.com/rust-lang/pkg-config-rs": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 6,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 2,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 10,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/rust-lang/pkg-config-rs",
+      "resolved_repo": "github.com/rust-lang/pkg-config-rs",
+      "score": 4.3,
+      "status": "ok",
+      "unknown_checks": [
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
     "github.com/rust-lang/regex": {
       "case_recovered": false,
       "checks": {
@@ -12347,6 +14882,15 @@
         "Signed-Releases"
       ]
     },
+    "github.com/rust-native-tls/rust-native-tls": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/rust-native-tls/rust-native-tls",
+      "resolved_repo": "github.com/rust-native-tls/rust-native-tls",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
     "github.com/rust-num/num-traits": {
       "case_recovered": false,
       "checks": {
@@ -12371,6 +14915,15 @@
         "Packaging",
         "Signed-Releases"
       ]
+    },
+    "github.com/rust-openssl/rust-openssl": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/rust-openssl/rust-openssl",
+      "resolved_repo": "github.com/rust-openssl/rust-openssl",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
     },
     "github.com/rust-random/getrandom": {
       "case_recovered": false,
@@ -12456,6 +15009,110 @@
         "Signed-Releases"
       ]
     },
+    "github.com/rusticstuff/simdutf8": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 0,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 10,
+        "License": 9,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/rusticstuff/simdutf8",
+      "resolved_repo": "github.com/rusticstuff/simdutf8",
+      "score": 3.8,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/rustls/hyper-rustls": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/rustls/hyper-rustls",
+      "resolved_repo": "github.com/rustls/hyper-rustls",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
+    "github.com/rustls/openssl-probe": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/rustls/openssl-probe",
+      "resolved_repo": "github.com/rustls/openssl-probe",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
+    "github.com/rustls/pemfile": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 10,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 9,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/rustls/pemfile",
+      "resolved_repo": "github.com/rustls/pemfile",
+      "score": 4.2,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/rustls/pki-types": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/rustls/pki-types",
+      "resolved_repo": "github.com/rustls/pki-types",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
+    "github.com/rustls/rustls": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/rustls/rustls",
+      "resolved_repo": "github.com/rustls/rustls",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
+    "github.com/rustls/tokio-rustls": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/rustls/tokio-rustls",
+      "resolved_repo": "github.com/rustls/tokio-rustls",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
+    "github.com/rustls/webpki": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/rustls/webpki",
+      "resolved_repo": "github.com/rustls/webpki",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
     "github.com/rustwasm/console_error_panic_hook": {
       "case_recovered": false,
       "checks": {
@@ -12506,6 +15163,31 @@
         "Token-Permissions"
       ]
     },
+    "github.com/seanmonstar/httparse": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 7,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 10,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/seanmonstar/httparse",
+      "resolved_repo": "github.com/seanmonstar/httparse",
+      "score": 4.7,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
     "github.com/seanmonstar/reqwest": {
       "case_recovered": false,
       "checks": {
@@ -12529,6 +15211,56 @@
         "Branch-Protection",
         "Packaging",
         "Signed-Releases"
+      ]
+    },
+    "github.com/seanmonstar/try-lock": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 3,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/seanmonstar/try-lock",
+      "resolved_repo": "github.com/seanmonstar/try-lock",
+      "score": 3.4,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/seanmonstar/want": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 1,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 1,
+        "SAST": 0,
+        "Security-Policy": 0
+      },
+      "repo": "github.com/seanmonstar/want",
+      "resolved_repo": "github.com/seanmonstar/want",
+      "score": 2.3,
+      "status": "ok",
+      "unknown_checks": [
+        "Dangerous-Workflow",
+        "Packaging",
+        "Pinned-Dependencies",
+        "Signed-Releases",
+        "Token-Permissions"
       ]
     },
     "github.com/serde-rs/json": {
@@ -12577,6 +15309,106 @@
       "status": "ok",
       "unknown_checks": [
         "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/servo/core-foundation-rs": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 10,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 9,
+        "Maintained": 3,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/servo/core-foundation-rs",
+      "resolved_repo": "github.com/servo/core-foundation-rs",
+      "score": 4.5,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/servo/rust-fnv": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 5,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/servo/rust-fnv",
+      "resolved_repo": "github.com/servo/rust-fnv",
+      "score": 3.7,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/servo/rust-url": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 9,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 10,
+        "License": 10,
+        "Maintained": 10,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 10,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/servo/rust-url",
+      "resolved_repo": "github.com/servo/rust-url",
+      "score": 6.8,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/sfackler/foreign-types": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 3,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/sfackler/foreign-types",
+      "resolved_repo": "github.com/sfackler/foreign-types",
+      "score": 3.1,
+      "status": "ok",
+      "unknown_checks": [
         "Packaging",
         "Signed-Releases"
       ]
@@ -13240,6 +16072,15 @@
       "status": "not_found",
       "unknown_checks": []
     },
+    "github.com/smol-rs/atomic-waker": {
+      "case_recovered": false,
+      "checks": {},
+      "repo": "github.com/smol-rs/atomic-waker",
+      "resolved_repo": "github.com/smol-rs/atomic-waker",
+      "score": null,
+      "status": "not_found",
+      "unknown_checks": []
+    },
     "github.com/smol-rs/fastrand": {
       "case_recovered": false,
       "checks": {
@@ -13306,6 +16147,56 @@
       "repo": "github.com/stefanpenner/get-caller-file",
       "resolved_repo": "github.com/stefanpenner/get-caller-file",
       "score": 2.1,
+      "status": "ok",
+      "unknown_checks": [
+        "Dangerous-Workflow",
+        "Packaging",
+        "Pinned-Dependencies",
+        "Signed-Releases",
+        "Token-Permissions"
+      ]
+    },
+    "github.com/steffengy/schannel-rs": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 2,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 3,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/steffengy/schannel-rs",
+      "resolved_repo": "github.com/steffengy/schannel-rs",
+      "score": 3.7,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
+    "github.com/storyyeller/stable_deref_trait": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 5,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 0,
+        "SAST": 0,
+        "Security-Policy": 0
+      },
+      "repo": "github.com/storyyeller/stable_deref_trait",
+      "resolved_repo": "github.com/storyyeller/stable_deref_trait",
+      "score": 2.8,
       "status": "ok",
       "unknown_checks": [
         "Dangerous-Workflow",
@@ -13526,6 +16417,31 @@
         "Token-Permissions"
       ]
     },
+    "github.com/thomcc/core_detect": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "Branch-Protection": 0,
+        "CII-Best-Practices": 0,
+        "Code-Review": 0,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/thomcc/core_detect",
+      "resolved_repo": "github.com/thomcc/core_detect",
+      "score": 2.8,
+      "status": "ok",
+      "unknown_checks": [
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
     "github.com/tj/commander.js": {
       "case_recovered": false,
       "checks": {
@@ -13701,6 +16617,31 @@
         "Signed-Releases"
       ]
     },
+    "github.com/tokio-rs/tls": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 10,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/tokio-rs/tls",
+      "resolved_repo": "github.com/tokio-rs/tls",
+      "score": 4.2,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
     "github.com/tokio-rs/tokio": {
       "case_recovered": false,
       "checks": {
@@ -13751,6 +16692,31 @@
         "Signed-Releases"
       ]
     },
+    "github.com/tower-rs/tower": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 9,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 0,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/tower-rs/tower",
+      "resolved_repo": "github.com/tower-rs/tower",
+      "score": 4.1,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
     "github.com/troygoode/node-require-directory": {
       "case_recovered": false,
       "checks": {
@@ -13774,6 +16740,35 @@
         "Pinned-Dependencies",
         "Signed-Releases",
         "Token-Permissions"
+      ]
+    },
+    "github.com/unicode-org/icu4x": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 9,
+        "Branch-Protection": 5,
+        "CI-Tests": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 9,
+        "Contributors": 10,
+        "Dangerous-Workflow": 10,
+        "Dependency-Update-Tool": 10,
+        "Fuzzing": 10,
+        "License": 9,
+        "Maintained": 10,
+        "Pinned-Dependencies": 9,
+        "SAST": 0,
+        "Security-Policy": 10,
+        "Signed-Releases": 0,
+        "Token-Permissions": 0,
+        "Vulnerabilities": 0
+      },
+      "repo": "github.com/unicode-org/icu4x",
+      "resolved_repo": "github.com/unicode-org/icu4x",
+      "score": 6.4,
+      "status": "ok",
+      "unknown_checks": [
+        "Packaging"
       ]
     },
     "github.com/unicode-rs/unicode-width": {
@@ -13988,6 +16983,31 @@
         "Signed-Releases"
       ]
     },
+    "github.com/yaahc/displaydoc": {
+      "case_recovered": false,
+      "checks": {
+        "Binary-Artifacts": 10,
+        "CII-Best-Practices": 0,
+        "Code-Review": 6,
+        "Dangerous-Workflow": 10,
+        "Fuzzing": 0,
+        "License": 10,
+        "Maintained": 5,
+        "Pinned-Dependencies": 0,
+        "SAST": 0,
+        "Security-Policy": 0,
+        "Token-Permissions": 0
+      },
+      "repo": "github.com/yaahc/displaydoc",
+      "resolved_repo": "github.com/yaahc/displaydoc",
+      "score": 4.3,
+      "status": "ok",
+      "unknown_checks": [
+        "Branch-Protection",
+        "Packaging",
+        "Signed-Releases"
+      ]
+    },
     "github.com/yahoo/serialize-javascript": {
       "case_recovered": false,
       "checks": {
@@ -14167,13 +17187,22 @@
   "version_repos": {
     "cargo:addr2line@0.27.1": "github.com/gimli-rs/addr2line",
     "cargo:adler2@2.0.1": "github.com/oyvindln/adler2",
+    "cargo:aho-corasick@1.1.5": "github.com/BurntSushi/aho-corasick",
+    "cargo:anstream@0.6.21": "github.com/rust-cli/anstyle",
+    "cargo:anstyle-parse@0.2.7": "github.com/rust-cli/anstyle",
+    "cargo:anstyle-query@1.1.6": "github.com/rust-cli/anstyle",
+    "cargo:anstyle-wincon@3.0.12": "github.com/rust-cli/anstyle",
+    "cargo:anstyle@1.0.15": "github.com/rust-cli/anstyle",
     "cargo:async-stream-impl@0.3.6": "github.com/tokio-rs/async-stream",
     "cargo:async-stream@0.3.6": "github.com/tokio-rs/async-stream",
     "cargo:async-trait@0.1.89": "github.com/dtolnay/async-trait",
+    "cargo:atomic-waker@1.1.2": "github.com/smol-rs/atomic-waker",
     "cargo:atty@0.2.14": "github.com/softprops/atty",
     "cargo:autocfg@1.5.1": "github.com/cuviper/autocfg",
+    "cargo:axum-core@0.5.6": "github.com/tokio-rs/axum",
     "cargo:axum@0.8.1": "github.com/tokio-rs/axum",
     "cargo:backtrace@0.3.77": "github.com/rust-lang/backtrace-rs",
+    "cargo:base64@0.22.1": "github.com/marshallpierce/rust-base64",
     "cargo:bincode@1.3.3": "github.com/bincode-org/bincode",
     "cargo:bitflags@1.3.2": "github.com/bitflags/bitflags",
     "cargo:bitflags@2.13.2": "github.com/bitflags/bitflags",
@@ -14181,11 +17210,19 @@
     "cargo:bytes@1.12.2": "github.com/tokio-rs/bytes",
     "cargo:cast@0.3.0": "github.com/japaric/cast.rs",
     "cargo:cc@1.13.0": "github.com/rust-lang/cc-rs",
+    "cargo:cc@1.14.0": "github.com/rust-lang/cc-rs",
     "cargo:cfg-if@1.0.5": "github.com/rust-lang/cfg-if",
     "cargo:cfg_aliases@0.2.2": "github.com/katharostech/cfg_aliases",
     "cargo:clap@2.34.0": "github.com/clap-rs/clap",
     "cargo:clap@4.5.26": "github.com/clap-rs/clap",
+    "cargo:clap_builder@4.5.26": "github.com/clap-rs/clap",
+    "cargo:clap_lex@0.7.7": "github.com/clap-rs/clap",
+    "cargo:colorchoice@1.0.6": "github.com/rust-cli/anstyle",
     "cargo:console_error_panic_hook@0.1.7": "github.com/rustwasm/console_error_panic_hook",
+    "cargo:core-foundation-sys@0.8.7": "github.com/servo/core-foundation-rs",
+    "cargo:core-foundation@0.10.1": "github.com/servo/core-foundation-rs",
+    "cargo:core-foundation@0.9.4": "github.com/servo/core-foundation-rs",
+    "cargo:core_detect@1.0.0": "github.com/thomcc/core_detect",
     "cargo:criterion-plot@0.4.5": "github.com/criterion-rs/criterion.rs",
     "cargo:criterion@0.3.6": "github.com/criterion-rs/criterion.rs",
     "cargo:crossbeam-deque@0.8.8": "github.com/crossbeam-rs/crossbeam",
@@ -14193,11 +17230,19 @@
     "cargo:crossbeam-utils@0.8.23": "github.com/crossbeam-rs/crossbeam",
     "cargo:csv-core@0.1.13": "github.com/BurntSushi/rust-csv",
     "cargo:csv@1.3.1": "github.com/BurntSushi/rust-csv",
+    "cargo:displaydoc@0.2.7": "github.com/yaahc/displaydoc",
     "cargo:downcast@0.11.0": "github.com/fkoep/downcast-rs",
     "cargo:either@1.19.0": "github.com/rayon-rs/either",
+    "cargo:encoding_rs@0.8.44": "github.com/hsivonen/encoding_rs",
+    "cargo:equivalent@1.0.3": "github.com/indexmap-rs/equivalent",
     "cargo:errno@0.3.15": "github.com/lambda-fairy/rust-errno",
     "cargo:fastrand@2.5.0": "github.com/smol-rs/fastrand",
     "cargo:find-msvc-tools@0.1.17": "github.com/rust-lang/cc-rs",
+    "cargo:find-msvc-tools@0.1.18": "github.com/rust-lang/cc-rs",
+    "cargo:fnv@1.0.7": "github.com/servo/rust-fnv",
+    "cargo:foreign-types-shared@0.1.1": "github.com/sfackler/foreign-types",
+    "cargo:foreign-types@0.3.2": "github.com/sfackler/foreign-types",
+    "cargo:form_urlencoded@1.2.3": "github.com/servo/rust-url",
     "cargo:fragile@2.1.0": "github.com/mitsuhiko/fragile",
     "cargo:futures-channel@0.3.34": "github.com/rust-lang/futures-rs",
     "cargo:futures-core@0.3.34": "github.com/rust-lang/futures-rs",
@@ -14212,8 +17257,31 @@
     "cargo:getrandom@0.2.17": "github.com/rust-random/getrandom",
     "cargo:getrandom@0.4.4": "github.com/rust-random/getrandom",
     "cargo:gimli@0.34.0": "github.com/gimli-rs/gimli",
+    "cargo:h2@0.4.21": "github.com/hyperium/h2",
     "cargo:half@1.8.3": "github.com/VoidStarKat/half-rs",
+    "cargo:hashbrown@0.17.2": "github.com/rust-lang/hashbrown",
     "cargo:hermit-abi@0.1.19": "github.com/hermit-os/hermit-rs",
+    "cargo:http-body-util@0.1.5": "github.com/hyperium/http-body",
+    "cargo:http-body@1.1.0": "github.com/hyperium/http-body",
+    "cargo:http@1.6.0": "github.com/hyperium/http",
+    "cargo:httparse@1.10.1": "github.com/seanmonstar/httparse",
+    "cargo:httpdate@1.0.3": "github.com/pyfisch/httpdate",
+    "cargo:hyper-rustls@0.27.10": "github.com/rustls/hyper-rustls",
+    "cargo:hyper-tls@0.6.0": "github.com/hyperium/hyper-tls",
+    "cargo:hyper-util@0.1.22": "github.com/hyperium/hyper-util",
+    "cargo:hyper@1.13.1": "github.com/hyperium/hyper",
+    "cargo:icu_collections@2.4.0": "github.com/unicode-org/icu4x",
+    "cargo:icu_locale_core@2.4.0": "github.com/unicode-org/icu4x",
+    "cargo:icu_normalizer@2.4.0": "github.com/unicode-org/icu4x",
+    "cargo:icu_normalizer_data@2.4.0": "github.com/unicode-org/icu4x",
+    "cargo:icu_properties@2.4.0": "github.com/unicode-org/icu4x",
+    "cargo:icu_properties_data@2.4.0": "github.com/unicode-org/icu4x",
+    "cargo:icu_provider@2.4.0": "github.com/unicode-org/icu4x",
+    "cargo:idna@1.1.0": "github.com/servo/rust-url",
+    "cargo:idna_adapter@1.2.2": "github.com/hsivonen/idna_adapter",
+    "cargo:indexmap@2.15.0": "github.com/indexmap-rs/indexmap",
+    "cargo:ipnet@2.12.3": "github.com/krisprice/ipnet",
+    "cargo:is_terminal_polyfill@1.70.2": "github.com/polyfill-rs/is_terminal_polyfill",
     "cargo:itertools@0.10.5": "github.com/rust-itertools/itertools",
     "cargo:itoa@1.0.19": "github.com/dtolnay/itoa",
     "cargo:js-sys@0.3.107": null,
@@ -14223,33 +17291,47 @@
     "cargo:libm@0.1.4": "github.com/rust-lang/compiler-builtins",
     "cargo:libm@0.2.16": "github.com/rust-lang/compiler-builtins",
     "cargo:linux-raw-sys@0.12.1": "github.com/sunfishcode/linux-raw-sys",
+    "cargo:litemap@0.8.3": "github.com/unicode-org/icu4x",
     "cargo:lock_api@0.4.14": "github.com/Amanieu/parking_lot",
     "cargo:log@0.4.35": "github.com/rust-lang/log",
     "cargo:loom@0.7.3": "github.com/tokio-rs/loom",
     "cargo:matchers@0.1.0": "github.com/hawkw/matchers",
+    "cargo:matchit@0.8.4": "github.com/ibraheemdev/matchit",
     "cargo:memchr@2.8.4": "github.com/BurntSushi/memchr",
     "cargo:memoffset@0.9.1": "github.com/Gilnaa/memoffset",
+    "cargo:mime@0.3.18": "github.com/hyperium/mime",
     "cargo:minicov@0.3.9": "github.com/Amanieu/minicov",
     "cargo:miniz_oxide@0.9.1": null,
     "cargo:mio-aio@0.9.0": "github.com/asomers/mio-aio",
     "cargo:mio@0.8.11": "github.com/tokio-rs/mio",
     "cargo:mio@1.2.5": "github.com/tokio-rs/mio",
+    "cargo:mio@1.2.6": "github.com/tokio-rs/mio",
     "cargo:mockall@0.11.4": "github.com/asomers/mockall",
     "cargo:mockall_derive@0.11.4": "github.com/asomers/mockall",
+    "cargo:multiversion_no_op@1.0.0": "github.com/hsivonen/multiversion_no_op",
+    "cargo:native-tls@0.2.18": "github.com/rust-native-tls/rust-native-tls",
     "cargo:nix@0.29.0": "github.com/nix-rust/nix",
     "cargo:nu-ansi-term@0.50.3": "github.com/nushell/nu-ansi-term",
     "cargo:num-traits@0.2.19": "github.com/rust-num/num-traits",
     "cargo:object@0.40.0": "github.com/gimli-rs/object",
     "cargo:once_cell@1.21.4": "github.com/matklad/once_cell",
+    "cargo:once_cell_polyfill@1.70.2": "github.com/polyfill-rs/once_cell_polyfill",
     "cargo:oorandom@11.1.5": null,
+    "cargo:openssl-macros@0.1.1": null,
+    "cargo:openssl-probe@0.2.2": "github.com/rustls/openssl-probe",
+    "cargo:openssl-sys@0.9.118": "github.com/rust-openssl/rust-openssl",
+    "cargo:openssl@0.10.82": "github.com/rust-openssl/rust-openssl",
     "cargo:packed_simd_2@0.3.8": "github.com/rust-lang/packed_simd",
     "cargo:parking_lot@0.12.5": "github.com/Amanieu/parking_lot",
     "cargo:parking_lot_core@0.9.12": "github.com/Amanieu/parking_lot",
+    "cargo:percent-encoding@2.3.2": "github.com/servo/rust-url",
     "cargo:pin-project-lite@0.2.19": "github.com/taiki-e/pin-project-lite",
     "cargo:pin-utils@0.1.1": "github.com/rust-lang/pin-utils",
+    "cargo:pkg-config@0.3.34": "github.com/rust-lang/pkg-config-rs",
     "cargo:plotters-backend@0.3.7": "github.com/plotters-rs/plotters",
     "cargo:plotters-svg@0.3.7": "github.com/plotters-rs/plotters",
     "cargo:plotters@0.3.7": "github.com/plotters-rs/plotters",
+    "cargo:potential_utf@0.1.6": "github.com/unicode-org/icu4x",
     "cargo:ppv-lite86@0.2.21": "github.com/cryptocorrosion/cryptocorrosion",
     "cargo:predicates-core@1.0.10": "github.com/assert-rs/predicates-rs",
     "cargo:predicates-tree@1.0.13": "github.com/assert-rs/predicates-rs",
@@ -14271,54 +17353,98 @@
     "cargo:rayon@1.12.0": "github.com/rayon-rs/rayon",
     "cargo:redox_syscall@0.5.18": null,
     "cargo:regex-automata@0.1.10": "github.com/rust-lang/regex",
+    "cargo:regex-automata@0.4.19": "github.com/rust-lang/regex",
     "cargo:regex-syntax@0.6.29": "github.com/rust-lang/regex",
     "cargo:regex-syntax@0.7.5": "github.com/rust-lang/regex",
+    "cargo:regex-syntax@0.8.12": "github.com/rust-lang/regex",
     "cargo:regex@1.11.1": "github.com/rust-lang/regex",
     "cargo:regex@1.8.4": "github.com/rust-lang/regex",
     "cargo:reqwest@0.12.12": "github.com/seanmonstar/reqwest",
+    "cargo:ring@0.17.14": "github.com/briansmith/ring",
     "cargo:rustc-demangle@0.1.28": "github.com/rust-lang/rustc-demangle",
     "cargo:rustix@1.1.6": "github.com/bytecodealliance/rustix",
+    "cargo:rustls-pemfile@2.2.0": "github.com/rustls/pemfile",
+    "cargo:rustls-pki-types@1.16.0": "github.com/rustls/pki-types",
+    "cargo:rustls-webpki@0.103.17": "github.com/rustls/webpki",
+    "cargo:rustls@0.23.49": "github.com/rustls/rustls",
     "cargo:rustversion@1.0.23": "github.com/dtolnay/rustversion",
     "cargo:ryu@1.0.23": "github.com/dtolnay/ryu",
     "cargo:same-file@1.0.6": "github.com/BurntSushi/same-file",
+    "cargo:schannel@0.1.31": "github.com/steffengy/schannel-rs",
     "cargo:scoped-tls@1.0.1": "github.com/alexcrichton/scoped-tls",
     "cargo:scopeguard@1.2.0": "github.com/bluss/scopeguard",
+    "cargo:security-framework-sys@2.17.0": "github.com/kornelski/rust-security-framework",
+    "cargo:security-framework@3.7.0": "github.com/kornelski/rust-security-framework",
     "cargo:serde@1.0.195": "github.com/serde-rs/serde",
     "cargo:serde@1.0.210": "github.com/serde-rs/serde",
     "cargo:serde@1.0.217": "github.com/serde-rs/serde",
+    "cargo:serde@1.0.230": "github.com/serde-rs/serde",
     "cargo:serde_cbor@0.11.2": "github.com/pyfisch/cbor",
+    "cargo:serde_core@1.0.230": "github.com/serde-rs/serde",
     "cargo:serde_derive@1.0.195": "github.com/serde-rs/serde",
     "cargo:serde_derive@1.0.210": "github.com/serde-rs/serde",
+    "cargo:serde_derive@1.0.217": "github.com/serde-rs/serde",
+    "cargo:serde_derive@1.0.230": "github.com/serde-rs/serde",
     "cargo:serde_json@1.0.143": "github.com/serde-rs/json",
+    "cargo:serde_json@1.0.157": "github.com/serde-rs/json",
+    "cargo:serde_path_to_error@0.1.20": "github.com/dtolnay/path-to-error",
+    "cargo:serde_urlencoded@0.7.1": "github.com/nox/serde_urlencoded",
     "cargo:shlex@2.0.1": "github.com/comex/rust-shlex",
     "cargo:signal-hook-registry@1.4.9": "github.com/vorner/signal-hook",
+    "cargo:simdutf8@0.1.5": "github.com/rusticstuff/simdutf8",
     "cargo:slab@0.4.12": "github.com/tokio-rs/slab",
     "cargo:smallvec@1.16.6": "github.com/smallvec/smallvec",
     "cargo:socket2@0.5.10": "github.com/rust-lang/socket2",
+    "cargo:socket2@0.6.7": "github.com/rust-lang/socket2",
+    "cargo:stable_deref_trait@1.2.1": "github.com/storyyeller/stable_deref_trait",
+    "cargo:strsim@0.11.1": "github.com/rapidfuzz/strsim-rs",
+    "cargo:subtle@2.6.1": "github.com/dalek-cryptography/subtle",
     "cargo:syn@1.0.109": "github.com/dtolnay/syn",
     "cargo:syn@2.0.119": "github.com/dtolnay/syn",
     "cargo:syn@2.0.56": "github.com/dtolnay/syn",
     "cargo:syn@3.0.10": "github.com/dtolnay/syn",
+    "cargo:sync_wrapper@1.0.3": "github.com/Actyx/sync_wrapper",
+    "cargo:synstructure@0.14.0": "github.com/mystor/synstructure",
+    "cargo:system-configuration-sys@0.6.0": "github.com/mullvad/system-configuration-rs",
+    "cargo:system-configuration@0.6.1": "github.com/mullvad/system-configuration-rs",
     "cargo:tempfile@3.27.0": "github.com/Stebalien/tempfile",
     "cargo:termtree@0.5.1": "github.com/rust-cli/termtree",
     "cargo:textwrap@0.11.0": "github.com/mgeisler/textwrap",
     "cargo:thread_local@1.1.10": "github.com/Amanieu/thread_local-rs",
+    "cargo:tinystr@0.8.5": "github.com/unicode-org/icu4x",
     "cargo:tinytemplate@1.2.1": "github.com/bheisler/TinyTemplate",
     "cargo:tokio-macros@2.5.0": "github.com/tokio-rs/tokio",
+    "cargo:tokio-macros@2.7.2": "github.com/tokio-rs/tokio",
+    "cargo:tokio-native-tls@0.3.1": "github.com/tokio-rs/tls",
+    "cargo:tokio-rustls@0.26.6": "github.com/rustls/tokio-rustls",
     "cargo:tokio-stream@0.1.19": "github.com/tokio-rs/tokio",
     "cargo:tokio-test@0.4.6": "github.com/tokio-rs/tokio",
+    "cargo:tokio-util@0.7.20": "github.com/tokio-rs/tokio",
     "cargo:tokio@1.43.0": "github.com/tokio-rs/tokio",
     "cargo:tokio@1.54.1": "github.com/tokio-rs/tokio",
+    "cargo:tokio@1.54.2": "github.com/tokio-rs/tokio",
+    "cargo:tower-layer@0.3.3": "github.com/tower-rs/tower",
+    "cargo:tower-service@0.3.3": "github.com/tower-rs/tower",
+    "cargo:tower@0.5.3": "github.com/tower-rs/tower",
     "cargo:tracing-attributes@0.1.31": "github.com/tokio-rs/tracing",
     "cargo:tracing-core@0.1.36": "github.com/tokio-rs/tracing",
+    "cargo:tracing-core@0.1.37": "github.com/tokio-rs/tracing",
     "cargo:tracing-mock@0.1.0-beta.1": "github.com/tokio-rs/tracing",
     "cargo:tracing-subscriber@0.3.19": "github.com/tokio-rs/tracing",
     "cargo:tracing@0.1.41": "github.com/tokio-rs/tracing",
     "cargo:tracing@0.1.44": "github.com/tokio-rs/tracing",
+    "cargo:try-lock@0.2.5": "github.com/seanmonstar/try-lock",
     "cargo:unarray@0.1.4": "github.com/cameron1024/unarray",
     "cargo:unicode-ident@1.0.27": "github.com/dtolnay/unicode-ident",
     "cargo:unicode-width@0.1.14": "github.com/unicode-rs/unicode-width",
+    "cargo:untrusted@0.9.0": "github.com/briansmith/untrusted",
+    "cargo:url@2.5.9": "github.com/servo/rust-url",
+    "cargo:utf8_iter@1.1.0": "github.com/hsivonen/utf8_iter",
+    "cargo:utf8parse@0.2.2": "github.com/alacritty/vte",
+    "cargo:utf_types@1.0.0": "github.com/hsivonen/utf_types",
+    "cargo:vcpkg@0.2.15": "github.com/mcgoo/vcpkg-rs",
     "cargo:walkdir@2.5.1": "github.com/BurntSushi/walkdir",
+    "cargo:want@0.3.2": "github.com/seanmonstar/want",
     "cargo:wasi@0.11.1+wasi-snapshot-preview1": "github.com/bytecodealliance/wasi-rs",
     "cargo:wasm-bindgen-futures@0.4.64": null,
     "cargo:wasm-bindgen-futures@0.4.80": null,
@@ -14343,9 +17469,14 @@
     "cargo:winapi@0.3.9": "github.com/retep998/winapi-rs",
     "cargo:windows-core@0.100.0": "github.com/microsoft/windows-rs",
     "cargo:windows-link@0.100.0": "github.com/microsoft/windows-rs",
+    "cargo:windows-link@0.101.0": "github.com/microsoft/windows-rs",
     "cargo:windows-link@0.2.1": "github.com/microsoft/windows-rs",
+    "cargo:windows-registry@0.2.0": "github.com/microsoft/windows-rs",
     "cargo:windows-result@0.100.0": "github.com/microsoft/windows-rs",
+    "cargo:windows-result@0.2.0": "github.com/microsoft/windows-rs",
+    "cargo:windows-strings@0.1.0": "github.com/microsoft/windows-rs",
     "cargo:windows-strings@0.100.0": "github.com/microsoft/windows-rs",
+    "cargo:windows-sys@0.101.0": "github.com/microsoft/windows-rs",
     "cargo:windows-sys@0.48.0": "github.com/microsoft/windows-rs",
     "cargo:windows-sys@0.52.0": "github.com/microsoft/windows-rs",
     "cargo:windows-sys@0.61.2": "github.com/microsoft/windows-rs",
@@ -14366,8 +17497,18 @@
     "cargo:windows_x86_64_gnullvm@0.52.6": "github.com/microsoft/windows-rs",
     "cargo:windows_x86_64_msvc@0.48.5": "github.com/microsoft/windows-rs",
     "cargo:windows_x86_64_msvc@0.52.6": "github.com/microsoft/windows-rs",
+    "cargo:writeable@0.6.4": "github.com/unicode-org/icu4x",
+    "cargo:yoke-derive@0.8.4": "github.com/unicode-org/icu4x",
+    "cargo:yoke@0.8.4": "github.com/unicode-org/icu4x",
     "cargo:zerocopy-derive@0.8.66": "github.com/google/zerocopy",
     "cargo:zerocopy@0.8.66": "github.com/google/zerocopy",
+    "cargo:zerofrom-derive@0.1.8": "github.com/unicode-org/icu4x",
+    "cargo:zerofrom@0.1.8": "github.com/unicode-org/icu4x",
+    "cargo:zeroize@1.9.2": "github.com/RustCrypto/utils",
+    "cargo:zerotrie@0.2.5": "github.com/unicode-org/icu4x",
+    "cargo:zerovec-derive@0.11.7": "github.com/unicode-org/icu4x",
+    "cargo:zerovec@0.11.9": "github.com/unicode-org/icu4x",
+    "cargo:zmij@1.0.23": "github.com/dtolnay/zmij",
     "npm:@eslint-community/eslint-utils@4.10.1": "github.com/eslint-community/eslint-utils",
     "npm:@eslint-community/regexpp@4.12.3": "github.com/eslint-community/regexpp",
     "npm:@eslint/config-array@0.19.2": "github.com/eslint/rewrite",
